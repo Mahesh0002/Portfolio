@@ -1,0 +1,51 @@
+/* Obsidian Signal — single source of truth for visual values.
+   Every component must consume these variables; no raw hex in components. */
+
+:root {
+  /* Colour */
+  --color-canvas: #0a0d11;
+  --color-surface: #121820;
+  --color-surface-raised: #1b2530;
+  --color-surface-inset: #0f141a;
+  --color-border: #29333e;
+  --color-text-primary: #e8edf1;
+  --color-text-secondary: #a2adb7;
+  --color-text-muted: #75818c;
+  --color-accent: #86a8c4;
+
+  /* Radius */
+  --radius-panel: 18px;
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-spine: 6px;
+
+  /* Spacing (4px base rhythm) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-section: 64px;
+  --space-gutter-mobile: 20px;
+  --space-gutter-desktop: 64px;
+
+  /* Motion */
+  --motion-fast: 160ms;
+  --motion-base: 280ms;
+  --motion-slow: 480ms;
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+
+  /* Layout */
+  --rail-width: 104px;
+  --content-max-width: 1280px;
+  --rail-gutter-desktop: 80px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 1ms;
+    --motion-base: 1ms;
+    --motion-slow: 1ms;
+  }
+}
