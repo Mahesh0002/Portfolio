@@ -40,3 +40,32 @@ h1, h2, h3, h4, h5, h6 {
 .text-muted { color: var(--color-text-muted); }
 
 .accent-letter { color: var(--color-accent); }
+
+/* Open Runde weight utilities (verified supplied weights: 400, 500, 600, 700 — no 300) */
+.font-light { font-weight: var(--font-weight-light); }
+.font-medium { font-weight: var(--font-weight-medium); }
+.font-semibold { font-weight: var(--font-weight-semibold); }
+.font-bold { font-weight: var(--font-weight-bold); }
+
+/* Line-height helpers */
+.leading-none { line-height: 1; }
+.leading-tight { line-height: 1.25; }
+.leading-snug { line-height: 1.375; }
+
+/* Hero type scale */
+.text-hero-name {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.text-hero-role {
+  font-size: clamp(1rem, 2.5vw, 1.375rem);
+  font-weight: var(--font-weight-light);
+  line-height: 1.15;
+}
+.text-hero-intro {
+  font-size: clamp(0.95rem, 2vw, 1.125rem);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
