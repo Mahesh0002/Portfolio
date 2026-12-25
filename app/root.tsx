@@ -26,7 +26,8 @@ export default function Root() {
         "home";
 
   return (
-    <div className="flex h-screen overflow-hidden">
+    <div className="relative min-h-screen">
+      {/* Skip-to-content link */}
       <a
         href="#home"
         className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-surface-raised focus:text-accent focus:px-4 focus:py-2 focus:rounded focus:border border-accent"
@@ -34,6 +35,7 @@ export default function Root() {
         Skip to content
       </a>
 
+      {/* Left rail */}
       <aside
         className="fixed inset-y-0 left-0 z-40 flex flex-col items-center"
         style={{ width: `var(--rail-width)` }}
@@ -71,9 +73,8 @@ export default function Root() {
         </div>
       </aside>
 
-      <main
-        className="flex-1 h-screen overflow-y-auto pt-8 pb-12 pl-[calc(var(--rail-width)+var(--rail-gutter-desktop))] pr-8"
-      >
+      {/* Main content — starts after rail, document scrolls normally */}
+      <main className="relative z-10 min-h-screen pt-8 pb-12 pl-[var(--rail-width)] pr-8">
         <Outlet context={{ mobileOpen, setMobileOpen }} />
       </main>
     </div>
