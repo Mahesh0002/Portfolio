@@ -209,28 +209,30 @@ Until supplied, build phases 2–7 with accurately labelled placeholder data in 
 
 Blueprint §12 order retained. Exit criteria are additive.
 
-| Phase | Scope | Exit criteria |
-|---|---|---|
-| **0. Init + audit** | Git init, remote, `PLAN.md`, `.gitignore`, `README.md`, reference/skill audit | Repo initialised and pushed; blueprint §13 audit closed; stack versions verified |
-| **1. Scaffold + content inventory** | React Router Framework Mode + Vite + TS strict + Tailwind v4 + Fontsource Open Runde + Motion; real content data types | Typed content exists; dev/build works; Open Runde 400/500/600/700 self-hosted |
-| **2. Visual system** | `tokens.css`, `@theme` mapping, typography scale, focus ring, contrast check | All 9 colour tokens, no raw hex in components, WCAG AA contrast verified, skip link present |
-| **3. Left navigation rail** | Fixed content-sized rail, monogram, first-letter accent, active-section tracking, mobile compact rail | All 5 anchors work via pointer, keyboard, touch; no top bar; visible focus |
-| **4. Project bookshelf** | Ordered spines, first open by default, hover/focus/tap/arrow-key selection, shared `activeProjectId`, detail panel with curated commit timeline | Exactly one open panel; order never changes; mobile selector + full-width detail; no layout jump |
-| **5. Research + Education** | Editorial research entries; central-spine alternating timeline with 4-position cycle | Cards stay on their assigned side while scrolling; mobile one-sided spine; readable without motion |
-| **6. Page assembly** | Hero intro, section order, Contact + integrated footer, route metadata | Hero → Projects → Research → Education → Contact at all widths; no horizontal page overflow |
-| **7. Motion + Three.js** | Restrained transitions; lazy `HeroScene` (dark geometry, fine connections, desaturated blue-grey, subtle pointer/scroll response) | Text paints before WebGL; DPR cap; pauses off-screen/hidden; reduced-motion and WebGL fallback tested |
-| **8. Optional case studies** | Deep project routes only where content demands them | Shared rail/typography; direct URL and refresh work on host |
-| **9. Quality + deploy** | `web-design-guidelines` review, a11y/contrast/reduced-motion/keyboard audit, Lighthouse/Core Web Vitals, SEO metadata/sitemap, production build | Blueprint §19.12 acceptance checklist passes; limitations documented |
+| Phase | Section | Scope | Exit criteria |
+|---|---|---|---|
+| **0** | Scaffold | Git init, remote, `PLAN.md`, `.gitignore`, `README.md`, reference/skill audit, React Router Framework Mode + Vite + TS strict + Tailwind v4 + Fontsource Open Runde (400/500/600/700) + Motion | Repo initialised and pushed; blueprint §13 audit closed; dev/build works |
+| **1** | Left navigation rail | Fixed content-sized rail, `M` monogram, first-letter accent, five anchors (`#home` … `#contact`), active-section tracking, mobile compact rail | No top bar; all anchors work via pointer, keyboard, touch; visible focus ring |
+| **2** | Hero | Wordmark, positioning statement, About narrative (2–3 lines), Projects cue, lazy Three.js hero scene, reduced-motion/static fallback | Single split composition; text readable before WebGL loads; accent initial letter |
+| **3** | Projects | Left-to-right bookshelf, ordered spines, first project open by default, hover/focus/tap/arrow-key switching, shared `activeProjectId`, detail panel, curated GitHub commit timeline, mobile selector + full-width detail | Exactly one open panel; order never changes; no layout jump |
+| **4** | Research | Editorial research entries: question, method, state, finding; consistent card pattern | Readable without motion; consistent typography and spacing |
+| **5** | Education | Central-spine alternating timeline, four-position cycle (upper-left → lower-right → upper-right → lower-left), mobile one-sided spine | Cards stay on assigned side while scrolling; continuous spine; dates clear |
+| **6** | Contact | Contact block, professional links, integrated footer (not a sixth section) | Email visible/usable; external links labelled; footer at end of Contact |
+| **7** | Motion + polish | Restrained state transitions, bookshelf width/opacity transition, timeline reveal, skip-to-content | `prefers-reduced-motion` removes non-essential movement; no bounce |
+| **8** | Three.js signature | Lazy `HeroScene` only: dark geometry, fine connections, desaturated blue-grey highlights, subtle pointer/scroll response | Text paints before WebGL; DPR cap; pauses off-screen/hidden; WebGL fallback tested |
+| **9** | Quality + deploy | `web-design-guidelines` review, a11y/contrast/reduced-motion/keyboard audit, Lighthouse/Core Web Vitals, SEO metadata/sitemap, production build | Blueprint §19.12 acceptance checklist passes |
+| **10** | Optional case studies | Deep project routes only where content demands them | Shared rail/typography; direct URL and refresh work |
 
-### First implementation slice (Blueprint §12)
+### First implementation slice (section-phase order)
 
-1. Narrow left rail with `M` monogram, first-letter accent and five anchors.
-2. Bookshelf with three realistic projects, no animation first; verify geometry and information density.
-3. Add hover, focus, keyboard and touch transitions.
-4. Add detail content and curated GitHub commit timeline.
-5. Build central-spine Education timeline with four-position cycle.
-6. Add Research and complete vertical section sequence.
-7. Add Hero Three.js visual last, only after the page works well without it.
+1. Scaffold (Phase 0): stack, tokens base, dev/build.
+2. Left navigation rail (Phase 1): `M` monogram, first-letter accent, five anchors; no top bar.
+3. Hero (Phase 2): wordmark, positioning statement, About narrative, Projects cue; lazy Three.js scene added last within this phase only after DOM content works.
+4. Projects (Phase 3): bookshelf geometry with three realistic projects, no animation first; then hover/focus/tap/keyboard switching, shared `activeProjectId`, detail panel, curated GitHub commit timeline; mobile selector fallback.
+5. Research (Phase 4): editorial entries.
+6. Education (Phase 5): central-spine alternating timeline with four-position cycle.
+7. Contact (Phase 6): contact block, links, integrated footer.
+8. Motion (Phase 7), Three.js polish (Phase 8), QA (Phase 9), optional case studies (Phase 10).
 
 ---
 
