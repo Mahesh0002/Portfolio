@@ -3,6 +3,7 @@ build/
 dist/
 .react-router/
 .output/
+.vercel/
 .env
 .env.*
 !.env.example

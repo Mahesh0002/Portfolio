@@ -1,5 +1,5 @@
 
-import { MapPin, GraduationCap, ArrowUpRight } from "lucide-react";
+import { MapPin, GraduationCap } from "lucide-react";
 
 import { EDUCATION } from "../data/education";
 

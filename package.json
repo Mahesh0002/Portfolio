@@ -32,8 +32,6 @@
     "vite": "latest"
   },
   "engines": {
-    "node": ">=20",
-    "pnpm": ">=9"
-  },
-  "packageManager": "pnpm@9"
+    "node": ">=20.19.0"
+  }
 }
