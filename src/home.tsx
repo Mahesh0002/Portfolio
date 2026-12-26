@@ -3,18 +3,34 @@ export default function Home() {
   const focusAreas = [
     {
       number: "01",
-      title: "Interactive",
-      description: "Building interactive software and digital experiences.",
+      title: "Applied ML & Computer Vision",
+      description: "ML pipelines, computer vision models, and edge inference.",
     },
     {
       number: "02",
-      title: "Spatial",
-      description: "Exploring spatial interfaces and creative computing.",
+      title: "Neuro-Symbolic Systems",
+      description:
+        "Symbolic regression engines that recover governing equations from noisy data.",
     },
     {
       number: "03",
-      title: "Systems",
-      description: "Engineering software with an interest in how systems work.",
+      title: "C++20 / GTK4 Desktop",
+      description: "Native Linux software built with C++20, GTK4, and SQLite.",
+    },
+    {
+      number: "04",
+      title: "Local-First Full-Stack Web",
+      description: "Offline-first productivity tools with local agent loops.",
+    },
+    {
+      number: "05",
+      title: "Algorithms & Competitive Programming",
+      description: "500+ problems solved; C++ and algorithmic fundamentals.",
+    },
+    {
+      number: "06",
+      title: "UI/UX & 3D Prototyping",
+      description: "Interface design and interactive prototypes.",
     },
   ];
 
@@ -88,7 +104,7 @@ export default function Home() {
               uppercase tracking-[0.2em]
               text-secondary
             ">
-              Beyond the introduction
+              About me
             </p>
 
             <h2 className="
@@ -113,12 +129,8 @@ export default function Home() {
               leading-[1.9]
               text-secondary
             ">
-              I build{" "}
-              <span className="text-primary font-medium">
-                interactive, spatial, and systems software.
-              </span>{" "}
-              I'm interested in the intersection of engineering,
-              computation, and creative expression.
+              I'm Mahesh Ganji, a B.Tech CSE undergrad at Vardhaman
+              College of Engineering ('27, 8.49 CGPA).
             </p>
 
             <p className="
@@ -128,9 +140,12 @@ export default function Home() {
               leading-[1.9]
               text-secondary/70
             ">
-              Currently exploring creative coding and engineering
-              research, with a focus on experimenting, understanding
-              complex ideas, and turning them into working software.
+              Most of what I build starts with a problem I ran into
+              myself and got curious about. I like questioning every
+              decision along the way instead of just going with the
+              default, and I tend to optimize code to the brink—
+              sometimes well past where the simpler version would have
+              worked fine.
             </p>
 
           </div>
@@ -255,7 +270,7 @@ export default function Home() {
               mt-2 text-sm
               text-secondary/60
             ">
-              Ideas, experiments and technical research.
+              Question every decision, cut what isn't needed.
             </p>
           </div>
 
@@ -264,8 +279,9 @@ export default function Home() {
             items-center gap-3
           ">
             {[
-              "Creative coding",
-              "Engineering research",
+              "Applied ML",
+              "Systems",
+              "Local-First Web",
             ].map((item) => (
               <span
                 key={item}

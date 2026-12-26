@@ -19,9 +19,40 @@ export default function Contact() {
             <span className="accent-letter">C</span>ontact
           </h2>
 
-          <p className="text-body leading-relaxed text-secondary">
-            Contact details coming soon.
+          <p className="text-body leading-relaxed text-secondary mb-10">
+            Email is the best way to reach me. I'm also on GitHub and LinkedIn.
           </p>
+
+          <ul className="space-y-4">
+            <li>
+              <a
+                href="mailto:maheshganji057@gmail.com"
+                className="text-primary hover:text-accent transition-colors"
+              >
+                maheshganji057@gmail.com
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Mahesh0002"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:text-accent transition-colors"
+              >
+                GitHub — Mahesh0002
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com/in/mahesh-ganji"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:text-accent transition-colors"
+              >
+                LinkedIn — mahesh-ganji
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
