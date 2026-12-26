@@ -20,9 +20,9 @@ export default function Hero() {
         bg-canvas
       "
     >
-      {/* ============================================== */}
-      {/* 3D ENVIRONMENT                                 */}
-      {/* ============================================== */}
+      {/* ============================================ */}
+      {/* FULL-WIDTH 3D ENVIRONMENT */}
+      {/* ============================================ */}
 
       <div
         aria-hidden="true"
@@ -46,9 +46,9 @@ export default function Hero() {
         </Suspense>
       </div>
 
-      {/* ============================================== */}
-      {/* TEXT READABILITY                               */}
-      {/* ============================================== */}
+      {/* ============================================ */}
+      {/* TEXT READABILITY */}
+      {/* ============================================ */}
 
       <div
         aria-hidden="true"
@@ -56,25 +56,19 @@ export default function Hero() {
           pointer-events-none
           absolute inset-0 z-[1]
 
-          bg-gradient-to-r
-          from-canvas
-          via-canvas/90
-          to-transparent
+          [background-image:linear-gradient(90deg,var(--color-canvas)_0%,color-mix(in_srgb,var(--color-canvas)_96%,transparent)_22%,color-mix(in_srgb,var(--color-canvas)_88%,transparent)_36%,color-mix(in_srgb,var(--color-canvas)_66%,transparent)_50%,color-mix(in_srgb,var(--color-canvas)_25%,transparent)_68%,transparent_88%)]
 
-          [background-image:linear-gradient(90deg,var(--color-canvas)_0%,color-mix(in_srgb,var(--color-canvas)_95%,transparent)_28%,color-mix(in_srgb,var(--color-canvas)_78%,transparent)_45%,color-mix(in_srgb,var(--color-canvas)_35%,transparent)_62%,transparent_82%)]
-
-          max-[720px]:[background-image:linear-gradient(180deg,var(--color-canvas)_0%,color-mix(in_srgb,var(--color-canvas)_92%,transparent)_38%,color-mix(in_srgb,var(--color-canvas)_65%,transparent)_65%,transparent_100%)]
+          max-[720px]:[background-image:linear-gradient(180deg,var(--color-canvas)_0%,color-mix(in_srgb,var(--color-canvas)_96%,transparent)_32%,color-mix(in_srgb,var(--color-canvas)_78%,transparent)_56%,color-mix(in_srgb,var(--color-canvas)_30%,transparent)_78%,transparent_100%)]
         "
       />
 
-      {/* ============================================== */}
-      {/* HERO CONTENT                                   */}
-      {/* ============================================== */}
+      {/* ============================================ */}
+      {/* HERO CONTENT */}
+      {/* ============================================ */}
 
       <div
         className="
           relative z-10
-          mx-auto
           flex min-h-[100svh]
           w-full items-center
 
@@ -84,20 +78,24 @@ export default function Hero() {
           xl:px-20
 
           py-32
+
+          max-[720px]:items-start
+          max-[720px]:pt-36
+          max-[720px]:pb-28
         "
       >
         <div
           className="
+            mx-auto
             w-full
             max-w-[var(--content-max-width)]
-            mx-auto
           "
         >
           <div
             className="
               w-full
-              lg:w-[75%]
               max-w-[54rem]
+              lg:w-[75%]
               min-w-0
             "
           >
@@ -106,9 +104,9 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* ============================================== */}
-      {/* BOTTOM TRANSITION                              */}
-      {/* ============================================== */}
+      {/* ============================================ */}
+      {/* BOTTOM TRANSITION */}
+      {/* ============================================ */}
 
       <div
         aria-hidden="true"
@@ -124,9 +122,9 @@ export default function Hero() {
         "
       />
 
-      {/* ============================================== */}
-      {/* SCROLL INDICATOR                               */}
-      {/* ============================================== */}
+      {/* ============================================ */}
+      {/* SCROLL INDICATOR */}
+      {/* ============================================ */}
 
       <div
         className="
@@ -145,7 +143,7 @@ export default function Hero() {
       >
         <a
           href="#projects"
-          aria-label="Scroll to projects"
+          aria-label="Explore projects"
           className="
             pointer-events-auto
             group
@@ -157,7 +155,9 @@ export default function Hero() {
             tracking-[0.19em]
             text-secondary/60
 
-            transition-colors duration-300
+            transition-colors
+            duration-300
+
             hover:text-primary
 
             focus-visible:outline
@@ -175,7 +175,9 @@ export default function Hero() {
               rounded-full
               border border-border/60
 
-              transition-all duration-300
+              transition-all
+              duration-300
+
               group-hover:border-accent/50
               group-hover:bg-accent/5
               group-hover:text-accent
@@ -185,7 +187,8 @@ export default function Hero() {
               size={15}
               strokeWidth={1.6}
               className="
-                transition-transform duration-300
+                transition-transform
+                duration-300
                 group-hover:translate-y-1
               "
             />
