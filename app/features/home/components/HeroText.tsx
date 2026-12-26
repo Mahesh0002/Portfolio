@@ -7,35 +7,21 @@ import {
 
 export default function HeroText() {
   return (
-    <div className="
-      flex w-full max-w-[54rem]
-      flex-col items-start
-      justify-center
-    ">
-
+    <div
+      className="
+        flex w-full max-w-[60rem]
+        flex-col items-start
+        justify-center
+      "
+    >
       {/* ============================================ */}
       {/* EYEBROW */}
       {/* ============================================ */}
 
-      <div className="
-        mb-9
-        inline-flex items-center gap-3
-      ">
-        <span className="
-          relative flex size-2
-          shrink-0
-        ">
-          <span className="
-            absolute inline-flex
-            size-full rounded-full
-            bg-accent/40
-          " />
-
-          <span className="
-            relative inline-flex
-            size-2 rounded-full
-            bg-accent
-          " />
+      <div className="mb-9 inline-flex items-center gap-3">
+        <span className="relative flex size-2 shrink-0">
+          <span className="absolute inline-flex size-full rounded-full bg-accent/40" />
+          <span className="relative inline-flex size-2 rounded-full bg-accent" />
         </span>
 
         <span className="
@@ -64,10 +50,7 @@ export default function HeroText() {
       >
         <span
           data-hero-name-initial
-          className="
-            inline-block
-            accent-letter
-          "
+          className="inline-block accent-letter"
         >
           M
         </span>ahesh<span className="text-accent/50">.</span>
@@ -91,15 +74,9 @@ export default function HeroText() {
           Computer Science Undergraduate
         </span>
 
-        <span className="
-          size-1 rounded-full
-          bg-accent/70
-        " />
+        <span className="size-1 rounded-full bg-accent/70" />
 
-        <span className="
-          text-sm sm:text-base
-          text-secondary
-        ">
+        <span className="text-sm sm:text-base text-secondary">
           Engineering & Research
         </span>
       </div>
@@ -108,10 +85,7 @@ export default function HeroText() {
       {/* ENGINEERING PHILOSOPHY */}
       {/* ============================================ */}
 
-      <div className="
-        max-w-[49ch]
-      ">
-
+      <div className="max-w-[55ch]">
         <p className="
           text-[clamp(1.2rem,2.1vw,1.65rem)]
           leading-[1.55]
@@ -119,10 +93,7 @@ export default function HeroText() {
           text-secondary
         ">
           I build software where{" "}
-          <span className="
-            font-medium
-            text-primary
-          ">
+          <span className="font-medium text-primary">
             architecture, correctness, and performance
           </span>{" "}
           are deliberate engineering decisions.
@@ -130,7 +101,7 @@ export default function HeroText() {
 
         <p className="
           mt-5
-          max-w-[46ch]
+          max-w-[52ch]
           text-sm sm:text-base
           leading-[1.9]
           text-secondary/75
@@ -140,7 +111,6 @@ export default function HeroText() {
           with a focus on explicit boundaries, deterministic
           methods, and measurable results.
         </p>
-
       </div>
 
       {/* ============================================ */}
@@ -153,37 +123,24 @@ export default function HeroText() {
         items-center
         gap-x-7 gap-y-4
       ">
-
         {/* Primary action */}
         <a
           href="#projects"
           className="
-            group
-            inline-flex
-            items-center
-            gap-3
-
+            group inline-flex items-center gap-3
             rounded-full
             bg-accent
             px-6 py-3.5
-
-            text-sm
-            font-semibold
+            text-sm font-semibold
             text-canvas
-
             shadow-[0_0_30px_rgba(145,155,255,0.10)]
-
-            transition-all
-            duration-300
-
+            transition-all duration-300
             hover:-translate-y-1
             hover:shadow-[0_0_38px_rgba(145,155,255,0.24)]
-
             focus-visible:outline
             focus-visible:outline-2
             focus-visible:outline-offset-4
             focus-visible:outline-accent
-
             motion-reduce:transition-none
           "
         >
@@ -193,8 +150,7 @@ export default function HeroText() {
             size={17}
             strokeWidth={1.8}
             className="
-              transition-transform
-              duration-300
+              transition-transform duration-300
               group-hover:translate-x-1
               group-hover:-translate-y-1
             "
@@ -205,21 +161,12 @@ export default function HeroText() {
         <a
           href="#contact"
           className="
-            group
-            inline-flex
-            items-center
-            gap-2
-
+            group inline-flex items-center gap-2
             py-3
-            text-sm
-            font-medium
+            text-sm font-medium
             text-secondary
-
-            transition-colors
-            duration-300
-
+            transition-colors duration-300
             hover:text-primary
-
             focus-visible:outline
             focus-visible:outline-2
             focus-visible:outline-offset-4
@@ -232,14 +179,12 @@ export default function HeroText() {
             size={16}
             strokeWidth={1.7}
             className="
-              transition-transform
-              duration-300
+              transition-transform duration-300
               group-hover:translate-x-1
               group-hover:translate-y-1
             "
           />
         </a>
-
       </div>
 
       {/* ============================================ */}
@@ -268,8 +213,7 @@ export default function HeroText() {
           >
             <span className="
               text-[9px] sm:text-[10px]
-              font-medium
-              uppercase
+              font-medium uppercase
               tracking-[0.16em]
               text-secondary/65
               whitespace-nowrap
@@ -279,14 +223,12 @@ export default function HeroText() {
 
             {index !== 2 && (
               <span className="
-                size-1
-                rounded-full
+                size-1 rounded-full
                 bg-accent/50
               " />
             )}
           </div>
         ))}
-
       </div>
 
     </div>

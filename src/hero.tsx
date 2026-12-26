@@ -74,8 +74,8 @@ export default function Hero() {
 
           px-6
           sm:px-10
-          lg:px-14
-          xl:px-20
+          lg:px-10
+          xl:px-14
 
           py-32
 
@@ -94,8 +94,8 @@ export default function Hero() {
           <div
             className="
               w-full
-              max-w-[54rem]
-              lg:w-[75%]
+              max-w-[60rem]
+              lg:w-[82%]
               min-w-0
             "
           >
@@ -137,8 +137,8 @@ export default function Hero() {
 
           px-6
           sm:px-10
-          lg:px-14
-          xl:px-20
+          lg:px-10
+          xl:px-14
         "
       >
         <a
